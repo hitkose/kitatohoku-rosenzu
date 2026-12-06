@@ -296,7 +296,7 @@ function padding(){const open=!sheet.classList.contains('off'),wide=innerWidth>=
   return{top:hdr.offsetHeight+28,bottom:(open&&!wide?sheet.offsetHeight:0)+28,left:48,right:48+(open&&wide?408:0)}}
 
 const map=new maplibregl.Map({container:mapEl,style,bounds:bbox(allIds),fitBoundsOptions:{padding:padding()},
-  minZoom:zOf(300),maxZoom:17,maxBounds:[[137.5,37.0],[144.5,43.0]],renderWorldCopies:false,
+  minZoom:zOf(300),maxZoom:17,maxBounds:[[135.0,34.5],[147.0,46.5]],renderWorldCopies:false,
   dragRotate:false,pitchWithRotate:false,touchPitch:false,attributionControl:false,
   localIdeographFontFamily:'"Zen Kaku Gothic New", sans-serif'});
 map.touchZoomRotate.disableRotation();map.keyboard.disableRotation();
